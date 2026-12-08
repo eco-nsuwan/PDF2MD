@@ -1,0 +1,33 @@
+{
+  "name": "pdf2md",
+  "version": "1.0.0",
+  "description": "Local Web App for converting PDF files (local & Google Drive) into AI-ready Markdown",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"node --watch server/index.js\" \"vite\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "archiver": "^7.0.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "marked": "^15.0.12",
+    "multer": "^2.0.0",
+    "pdfjs-dist": "^5.2.133",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.0",
+    "concurrently": "^9.1.2",
+    "pdf-lib": "^1.17.1",
+    "vite": "^6.3.5"
+  }
+}
+
